@@ -8,7 +8,7 @@ use std::{
 
 use bytes::{Buf, Bytes};
 
-use crate::{mmap::MmappedSlice, MmapError};
+use crate::{MmapError, mmap::MmappedSlice};
 
 /// A cheaply cloneable owned buffer that may be backed by a memory-mapped file
 /// or [`Bytes`] in memory.
