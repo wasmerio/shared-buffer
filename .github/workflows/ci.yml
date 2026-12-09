@@ -8,7 +8,7 @@ on:
 
 env:
   DEFAULT_CRATE_NAME: shared_buffer
-  MSRV: 1.64.0
+  MSRV: 1.85.0
 
 jobs:
   check:
