@@ -32,11 +32,6 @@ jobs:
         uses: taiki-e/install-action@nextest
       - name: Rust Cache
         uses: Swatinem/rust-cache@v2
-      - name: Type Checking
-        uses: actions-rs/cargo@v1
-        with:
-          command: check
-          args: --workspace --verbose --locked
       - name: Build
         uses: actions-rs/cargo@v1
         with:
