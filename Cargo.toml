@@ -2,12 +2,11 @@
 name = "shared-buffer"
 description = "An abstraction over buffers backed by memory-mapped files or bytes in memory"
 authors = ["Wasmer Engineering Team <engineering@wasmer.io>"]
-edition = "2021"
-homepage = "https://github.com/wasmerio/shared-buffer.git"
+edition = "2024"
 license = "MIT OR Apache-2.0"
 readme = "README.md"
 repository = "https://github.com/wasmerio/shared-buffer.git"
-rust-version = "1.64.0"
+rust-version = "1.85.0"
 version = "0.1.4"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
